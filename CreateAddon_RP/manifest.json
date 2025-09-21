@@ -1,0 +1,19 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Create Addon Resource Pack",
+        "name": "Create Addon RP",
+        "uuid": "d5d0a0a3-1f5f-7d9a-1d5a-6d0e1f6a7b8c",
+        "pack_scope": "world",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "description": "Create Addon Resources",
+            "type": "resources",
+            "uuid": "e6e1b1b4-2a6a-8e0b-2e6b-7e1f2a7b8c9d",
+            "version": [1, 0, 0]
+        }
+    ]
+}

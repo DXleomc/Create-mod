@@ -1,0 +1,7 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/sculk",
+    "atlas_tile": "create_shaft_anim",
+    "ticks_per_frame": 5
+  }
+]

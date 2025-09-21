@@ -1,0 +1,39 @@
+{
+    "format_version": "1.21.100",
+    "minecraft:block": {
+        "description": {
+            "identifier": "create:shaft",
+            "menu_category": {
+                "category": "construction",
+                "group": "itemGroup.name.log"
+            },
+            "states": {
+                "create:rotating": [false, true]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 1.5
+            },
+            "minecraft:map_color": "#7F7F7F",
+            "minecraft:geometry": "geometry.shaft",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "create_shaft"
+                }
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('create:rotating') == true",
+                "components": {
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "create_shaft_anim"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
